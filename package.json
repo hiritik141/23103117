@@ -1,0 +1,11 @@
+{
+  "name": "backend-track",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend track starter with logging middleware and scheduler",
+  "main": "notification_app_be/server.js",
+  "scripts": {
+    "start": "node notification_app_be/server.js"
+  }
+}
+
